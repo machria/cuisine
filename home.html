@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon blog de cuisine</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="home.css">
+</head>
+<body data-category="all">
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand">
+                <p class="eyebrow">Carnet maison</p>
+                <h1>Mon blog de cuisine</h1>
+                <p class="subtitle">Toutes mes recettes, classées par catégories.</p>
+            </div>
+            <nav aria-label="Navigation principale">
+                <ul class="nav-list">
+                    <li><a href="home.html" class="active">Accueil</a></li>
+                    <li><a href="entrees.html">Entrées</a></li>
+                    <li><a href="plats.html">Plats</a></li>
+                    <li><a href="desserts.html">Desserts</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div>
+                <p class="eyebrow">Recettes maison</p>
+                <h2>Un carnet pour tes plats préférés</h2>
+                <p class="muted">Retrouve facilement tes recettes, par catégorie, avec ingrédients et étapes prêts à cuisiner.</p>
+                <div class="cta-row">
+                    <a class="btn btn-primary" href="plats.html">Voir les plats</a>
+                    <a class="btn" href="entrees.html">Entrées</a>
+                    <a class="btn" href="desserts.html">Desserts</a>
+                </div>
+            </div>
+            <div class="hero-card">
+                <p class="eyebrow">Astuce</p>
+                <h3>Ajoute tes recettes</h3>
+                <p class="muted">Ajoute un objet dans <code>home.js</code> (titre, ingrédients, étapes) et la page se mettra à jour.</p>
+            </div>
+        </section>
+
+        <section class="panel categories-overview">
+            <div class="section-head">
+                <div>
+                    <p class="eyebrow">Catégories</p>
+                    <h2>Choisis où cuisiner</h2>
+                    <p class="muted">Parcours les pages dédiées pour filtrer automatiquement les recettes.</p>
+                </div>
+            </div>
+            <div class="category-grid">
+                <a class="category-card" href="entrees.html">
+                    <div class="category-icon" aria-hidden="true">🥗</div>
+                    <div>
+                        <h3>Entrées</h3>
+                        <p class="muted">Salades, bruschettas, petites bouchées.</p>
+                    </div>
+                </a>
+                <a class="category-card" href="plats.html">
+                    <div class="category-icon" aria-hidden="true">🍽️</div>
+                    <div>
+                        <h3>Plats</h3>
+                        <p class="muted">Pâtes, rôtis, bowls et plats du quotidien.</p>
+                    </div>
+                </a>
+                <a class="category-card" href="desserts.html">
+                    <div class="category-icon" aria-hidden="true">🍰</div>
+                    <div>
+                        <h3>Desserts</h3>
+                        <p class="muted">Gâteaux express, tiramisu, douceurs.</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section class="panel">
+            <div class="section-head">
+                <div>
+                    <p class="eyebrow">Dernières recettes</p>
+                    <h2>Une sélection rapide</h2>
+                </div>
+                <a class="btn btn-ghost" href="plats.html">Voir tout</a>
+            </div>
+            <div class="recipes" data-recipes data-limit="6"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="year"></span> Mon blog de cuisine</p>
+        </div>
+    </footer>
+
+    <script src="home.js" defer></script>
+</body>
+</html>

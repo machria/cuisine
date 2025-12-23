@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desserts - Mon blog de cuisine</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="home.css">
+</head>
+<body data-category="desserts">
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand">
+                <p class="eyebrow">Carnet maison</p>
+                <h1>Desserts</h1>
+                <p class="subtitle">Gâteaux express, tiramisu, petites douceurs.</p>
+            </div>
+            <nav aria-label="Navigation principale">
+                <ul class="nav-list">
+                    <li><a href="home.html">Accueil</a></li>
+                    <li><a href="entrees.html">Entrées</a></li>
+                    <li><a href="plats.html">Plats</a></li>
+                    <li><a href="desserts.html" class="active">Desserts</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="panel">
+            <div class="section-head">
+                <div>
+                    <p class="eyebrow">Catégorie</p>
+                    <h2>Desserts</h2>
+                    <p class="muted">Idées rapides pour finir sur une note sucrée.</p>
+                </div>
+            </div>
+            <div class="recipes" data-recipes></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="year"></span> Mon blog de cuisine</p>
+        </div>
+    </footer>
+
+    <script src="home.js" defer></script>
+</body>
+</html>
